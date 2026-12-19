@@ -1,8 +1,10 @@
-# The papers of this hub, one [[paper]] per repository to be, grouped by family: the models that
-# generate networks, the algorithms that sample them, and the properties of the networks they
-# generate. It has no families yet: the maintainer chooses them with its first papers.
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: the generation of
+# networks with independent edges, with fixed degrees, and with constraints on degrees and blocks,
+# the benchmarks with planted communities, the generators that reproduce an observed network, and
+# the geometric generators.
 #
-# Each formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
+# formalization records the exact citation of its paper in its Phase 0, and corrects the entry
 # here.
 #
 # Fields of a paper:
@@ -30,3 +32,257 @@
 #   covered_by  what is already formalized, and where
 #   note        anything else
 #   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Independent edges and scalable generation"
+
+[[family]]
+id = 2
+title = "Fixed degrees and configuration models"
+
+[[family]]
+id = 3
+title = "Degree and block constraints"
+
+[[family]]
+id = 4
+title = "Planted benchmarks and outliers"
+
+[[family]]
+id = 5
+title = "Reproducing an observed network"
+
+[[family]]
+id = 6
+title = "Geometric generators"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Independent edges and scalable generation
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "batagelj2005"
+family = 1
+order = 1
+authors = "Batagelj, Brandes"
+year = "2005"
+title = "Efficient generation of large random networks"
+url = "https://doi.org/10.1103/PhysRevE.71.036113"
+kind = "theory+algorithm"
+root = "Batagelj2005"
+status = "todo"
+
+[[paper]]
+id = "miller2011"
+family = 1
+order = 2
+authors = "Miller, Hagberg"
+year = "2011"
+title = "Efficient Generation of Networks with Given Expected Degrees"
+url = "https://doi.org/10.1007/978-3-642-21286-4_10"
+kind = "theory+algorithm"
+root = "Miller2011"
+status = "todo"
+builds_on = ["batagelj2005"]
+
+[[paper]]
+id = "sanders2016"
+family = 1
+order = 3
+authors = "Sanders, Schulz"
+year = "2016"
+title = "Scalable generation of scale-free graphs"
+url = "https://doi.org/10.1016/j.ipl.2016.02.004"
+kind = "theory+algorithm"
+root = "Sanders2016"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Fixed degrees and configuration models
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "steger1999"
+family = 2
+order = 1
+authors = "Steger, Wormald"
+year = "1999"
+title = "Generating Random Regular Graphs Quickly"
+url = "https://doi.org/10.1017/S0963548399003867"
+kind = "theory+algorithm"
+root = "Steger1999"
+status = "todo"
+
+[[paper]]
+id = "bayati2010"
+family = 2
+order = 2
+authors = "Bayati, Kim, Saberi"
+year = "2010"
+title = "A Sequential Algorithm for Generating Random Graphs"
+url = "https://doi.org/10.1007/s00453-009-9340-1"
+kind = "theory+algorithm"
+root = "Bayati2010"
+status = "todo"
+
+[[paper]]
+id = "fosdick2018"
+family = 2
+order = 3
+authors = "Fosdick, Larremore, Nishimura, Ugander"
+year = "2018"
+title = "Configuring Random Graph Models with Fixed Degree Sequences"
+url = "https://doi.org/10.1137/16M1087175"
+kind = "theory+method"
+root = "Fosdick2018"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. Degree and block constraints
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "polaris"
+family = 3
+order = 1
+short = "Polaris"
+authors = "Preti, Riondato, Gionis, De Francisci Morales"
+year = "2025"
+title = "Polaris: Sampling from the Multigraph Configuration Model with Prescribed Color Assortativity"
+url = "https://doi.org/10.1145/3701551.3703560"
+kind = "theory+algorithm"
+root = "Polaris"
+status = "todo"
+
+[[paper]]
+id = "almendra-hernandez2026"
+family = 3
+order = 2
+authors = "Almendra-Hernández, De Loera, Petrović"
+year = "2026"
+title = "Irreducible Markov chains on spaces of graphs with fixed degree-color sequences"
+url = "https://doi.org/10.2140/astat.2026.17.101"
+kind = "theory"
+root = "AlmendraHernandez2026"
+status = "todo"
+note = "Algebraic Statistics 17 (2026), 101-123; arXiv 2402.09568 (2024)."
+
+# ---------------------------------------------------------------------------------------------
+# 4. Planted benchmarks and outliers
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "lfr"
+family = 4
+order = 1
+short = "LFR"
+authors = "Lancichinetti, Fortunato, Radicchi"
+year = "2008"
+title = "Benchmark graphs for testing community detection algorithms"
+url = "https://doi.org/10.1103/PhysRevE.78.046110"
+kind = "method"
+root = "Lfr"
+status = "todo"
+
+[[paper]]
+id = "abcd"
+family = 4
+order = 2
+short = "ABCD"
+authors = "Kamiński, Prałat, Théberge"
+year = "2021"
+title = "Artificial Benchmark for Community Detection (ABCD): Fast random graph model with community structure"
+url = "https://doi.org/10.1017/nws.2020.45"
+kind = "method"
+root = "Abcd"
+status = "todo"
+
+[[paper]]
+id = "abcd-o"
+family = 4
+order = 3
+short = "ABCD+o"
+authors = "Kamiński, Prałat, Théberge"
+year = "2023"
+title = "Artificial benchmark for community detection with outliers (ABCD+o)"
+url = "https://doi.org/10.1007/s41109-023-00552-9"
+kind = "method"
+root = "AbcdO"
+status = "todo"
+builds_on = ["abcd"]
+
+[[paper]]
+id = "abcd-o2"
+family = 4
+order = 4
+short = "ABCD+o²"
+authors = "Barrett et al."
+year = "2026"
+title = "The artificial benchmark for community detection with outliers and overlapping communities (ABCD+o²)"
+url = "https://doi.org/10.1093/comnet/cnag023"
+kind = "method"
+root = "AbcdO2"
+status = "todo"
+builds_on = ["abcd-o"]
+
+# ---------------------------------------------------------------------------------------------
+# 5. Reproducing an observed network
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "ec-sbm"
+family = 5
+order = 1
+short = "EC-SBM"
+authors = "Vu-Le, Anne, Chacko, Warnow"
+year = "2025"
+title = "EC-SBM synthetic network generator"
+url = "https://doi.org/10.1007/s41109-025-00701-2"
+kind = "method+empirical"
+root = "EcSbm"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "reccs"
+family = 5
+order = 2
+short = "RECCS"
+authors = "Anne et al."
+year = "2025"
+title = "RECCS: Realistic Cluster Connectivity Simulator for Synthetic Network Generation"
+url = "https://doi.org/10.1142/S0219525925400041"
+kind = "method+empirical"
+root = "Reccs"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Geometric generators
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "papadopoulos2012"
+family = 6
+order = 1
+authors = "Papadopoulos et al."
+year = "2012"
+title = "Popularity versus similarity in growing networks"
+url = "https://doi.org/10.1038/nature11459"
+kind = "theory+empirical"
+root = "Papadopoulos2012"
+status = "todo"
+
+[[paper]]
+id = "npso"
+family = 6
+order = 2
+short = "nPSO"
+authors = "Muscoloni, Cannistraci"
+year = "2018"
+title = "A nonuniform popularity-similarity optimization (nPSO) model to efficiently generate realistic complex networks with communities"
+url = "https://doi.org/10.1088/1367-2630/aac06f"
+kind = "method"
+root = "Npso"
+status = "todo"
+builds_on = ["papadopoulos2012"]
