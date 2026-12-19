@@ -5,7 +5,7 @@
 Lean 4 formalizations of papers on network generation: the models that generate networks, the
 algorithms that sample them, and the properties of the networks they generate.
 
-This repository is a hub of theory in the collection rooted at
+This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
 [`NetSciNetworkGeneration`](NetSciNetworkGeneration), for what two or more of its papers share and
 the root library does not hold. It has no modules yet; its
