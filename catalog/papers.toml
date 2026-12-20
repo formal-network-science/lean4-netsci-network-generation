@@ -85,6 +85,7 @@ kind = "theory+algorithm"
 root = "Miller2011"
 status = "todo"
 builds_on = ["batagelj2005"]
+starred = true
 
 [[paper]]
 id = "sanders2016"
@@ -137,6 +138,7 @@ url = "https://doi.org/10.1137/16M1087175"
 kind = "theory+method"
 root = "Fosdick2018"
 status = "todo"
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 3. Degree and block constraints
@@ -184,6 +186,7 @@ url = "https://doi.org/10.1103/PhysRevE.78.046110"
 kind = "method"
 root = "Lfr"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "abcd"
@@ -272,6 +275,7 @@ url = "https://doi.org/10.1038/nature11459"
 kind = "theory+empirical"
 root = "Papadopoulos2012"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "npso"

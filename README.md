@@ -55,14 +55,14 @@ The starred papers (★) are a shorter route through the field.
 ### 1. Independent edges and scalable generation
 
 - [ ] Batagelj, Brandes (2005), [Efficient generation of large random networks](https://doi.org/10.1103/PhysRevE.71.036113)
-- [ ] Miller, Hagberg (2011), [Efficient Generation of Networks with Given Expected Degrees](https://doi.org/10.1007/978-3-642-21286-4_10)
+- [ ] ★ Miller, Hagberg (2011), [Efficient Generation of Networks with Given Expected Degrees](https://doi.org/10.1007/978-3-642-21286-4_10)
 - [ ] Sanders, Schulz (2016), [Scalable generation of scale-free graphs](https://doi.org/10.1016/j.ipl.2016.02.004)
 
 ### 2. Fixed degrees and configuration models
 
 - [ ] Steger, Wormald (1999), [Generating Random Regular Graphs Quickly](https://doi.org/10.1017/S0963548399003867)
 - [ ] Bayati, Kim, Saberi (2010), [A Sequential Algorithm for Generating Random Graphs](https://doi.org/10.1007/s00453-009-9340-1)
-- [ ] Fosdick, Larremore, Nishimura, Ugander (2018), [Configuring Random Graph Models with Fixed Degree Sequences](https://doi.org/10.1137/16M1087175)
+- [ ] ★ Fosdick, Larremore, Nishimura, Ugander (2018), [Configuring Random Graph Models with Fixed Degree Sequences](https://doi.org/10.1137/16M1087175)
 
 ### 3. Degree and block constraints
 
@@ -71,7 +71,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 4. Planted benchmarks and outliers
 
-- [ ] Lancichinetti, Fortunato, Radicchi (2008), [Benchmark graphs for testing community detection algorithms](https://doi.org/10.1103/PhysRevE.78.046110)
+- [ ] ★ Lancichinetti, Fortunato, Radicchi (2008), [Benchmark graphs for testing community detection algorithms](https://doi.org/10.1103/PhysRevE.78.046110)
 - [ ] Kamiński, Prałat, Théberge (2021), [Artificial Benchmark for Community Detection (ABCD): Fast random graph model with community structure](https://doi.org/10.1017/nws.2020.45)
 - [ ] Kamiński, Prałat, Théberge (2023), [Artificial benchmark for community detection with outliers (ABCD+o)](https://doi.org/10.1007/s41109-023-00552-9)
 - [ ] Barrett et al. (2026), [The artificial benchmark for community detection with outliers and overlapping communities (ABCD+o²)](https://doi.org/10.1093/comnet/cnag023)
@@ -83,7 +83,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 6. Geometric generators
 
-- [ ] Papadopoulos et al. (2012), [Popularity versus similarity in growing networks](https://doi.org/10.1038/nature11459)
+- [ ] ★ Papadopoulos et al. (2012), [Popularity versus similarity in growing networks](https://doi.org/10.1038/nature11459)
 - [ ] Muscoloni, Cannistraci (2018), [A nonuniform popularity-similarity optimization (nPSO) model to efficiently generate realistic complex networks with communities](https://doi.org/10.1088/1367-2630/aac06f)
 
 <!-- END catalog:papers -->
