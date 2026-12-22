@@ -29,12 +29,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Independent edges and scalable generation](#1-independent-edges-and-scalable-generation) | 6 | 0 | 0 | 0 | 6 |
-| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 17 | 1 | 0 | 0 | 16 |
+| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 18 | 1 | 0 | 0 | 17 |
 | [3. Degree and block constraints](#3-degree-and-block-constraints) | 8 | 0 | 0 | 0 | 8 |
 | [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 7 | 0 | 0 | 0 | 7 |
 | [5. Reproducing an observed network](#5-reproducing-an-observed-network) | 3 | 0 | 0 | 0 | 3 |
 | [6. Geometric generators](#6-geometric-generators) | 6 | 0 | 0 | 0 | 6 |
-| **All** | **47** | **1** | **0** | **0** | **46** |
+| **All** | **48** | **1** | **0** | **0** | **47** |
 
 <!-- END catalog:summary -->
 
@@ -63,6 +63,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Fixed degrees and configuration models
 
+- [ ] Wormald (1984), [Generating random regular graphs](https://doi.org/10.1016/0196-6774(84)90030-0)
 - [ ] ★ Jerrum, Sinclair (1990), [Fast uniform generation of regular graphs](https://doi.org/10.1016/0304-3975(90)90164-D)
 - [ ] ★ McKay, Wormald (1990), [Uniform generation of random regular graphs of moderate degree](https://doi.org/10.1016/0196-6774(90)90029-E)
 - [ ] Steger, Wormald (1999), [Generating Random Regular Graphs Quickly](https://doi.org/10.1017/S0963548399003867)

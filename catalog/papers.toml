@@ -143,9 +143,21 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "jerrum1990"
+id = "wormald1984"
 family = 2
 order = 1
+authors = "Wormald"
+year = "1984"
+title = "Generating random regular graphs"
+url = "https://doi.org/10.1016/0196-6774(84)90030-0"
+kind = "theory+algorithm"
+root = "Wormald1984"
+status = "todo"
+
+[[paper]]
+id = "jerrum1990"
+family = 2
+order = 2
 authors = "Jerrum, Sinclair"
 year = "1990"
 title = "Fast uniform generation of regular graphs"
@@ -158,7 +170,7 @@ starred = true
 [[paper]]
 id = "mckay1990"
 family = 2
-order = 2
+order = 3
 authors = "McKay, Wormald"
 year = "1990"
 title = "Uniform generation of random regular graphs of moderate degree"
@@ -171,7 +183,7 @@ starred = true
 [[paper]]
 id = "steger1999"
 family = 2
-order = 3
+order = 4
 authors = "Steger, Wormald"
 year = "1999"
 title = "Generating Random Regular Graphs Quickly"
@@ -183,7 +195,7 @@ status = "todo"
 [[paper]]
 id = "kannan1999"
 family = 2
-order = 4
+order = 5
 authors = "Kannan, Tetali, Vempala"
 year = "1999"
 title = "Simple Markov-chain algorithms for generating bipartite graphs and tournaments"
@@ -195,7 +207,7 @@ status = "todo"
 [[paper]]
 id = "maslov2002"
 family = 2
-order = 5
+order = 6
 authors = "Maslov, Sneppen"
 year = "2002"
 title = "Specificity and Stability in Topology of Protein Networks"
@@ -207,7 +219,7 @@ status = "todo"
 [[paper]]
 id = "milo2003"
 family = 2
-order = 6
+order = 7
 authors = "Milo, Kashtan, Itzkovitz, Newman, Alon"
 year = "2003"
 title = "On the uniform generation of random graphs with prescribed degree sequences"
@@ -220,7 +232,7 @@ note = "A preprint, on arXiv only (cond-mat/0312028)."
 [[paper]]
 id = "kim2006"
 family = 2
-order = 7
+order = 8
 authors = "Kim, Vu"
 year = "2006"
 title = "Generating Random Regular Graphs"
@@ -232,7 +244,7 @@ status = "todo"
 [[paper]]
 id = "cooper2007"
 family = 2
-order = 8
+order = 9
 authors = "Cooper, Dyer, Greenhill"
 year = "2007"
 title = "Sampling Regular Graphs and a Peer-to-Peer Network"
@@ -244,7 +256,7 @@ status = "todo"
 [[paper]]
 id = "bayati2010"
 family = 2
-order = 9
+order = 10
 authors = "Bayati, Kim, Saberi"
 year = "2010"
 title = "A Sequential Algorithm for Generating Random Graphs"
@@ -256,7 +268,7 @@ status = "todo"
 [[paper]]
 id = "del-genio2010"
 family = 2
-order = 10
+order = 11
 authors = "Del Genio, Kim, Toroczkai, Bassler"
 year = "2010"
 title = "Efficient and Exact Sampling of Simple Graphs with Given Arbitrary Degree Sequence"
@@ -268,7 +280,7 @@ status = "todo"
 [[paper]]
 id = "blitzstein2011"
 family = 2
-order = 11
+order = 12
 authors = "Blitzstein, Diaconis"
 year = "2011"
 title = "A Sequential Importance Sampling Algorithm for Generating Random Graphs with Prescribed Degrees"
@@ -280,7 +292,7 @@ status = "todo"
 [[paper]]
 id = "greenhill2015"
 family = 2
-order = 12
+order = 13
 authors = "Greenhill"
 year = "2015"
 title = "The switch Markov chain for sampling irregular graphs (Extended Abstract)"
@@ -292,7 +304,7 @@ status = "todo"
 [[paper]]
 id = "viger2016"
 family = 2
-order = 13
+order = 14
 authors = "Viger, Latapy"
 year = "2016"
 title = "Efficient and simple generation of random simple connected graphs with prescribed degree sequence"
@@ -304,7 +316,7 @@ status = "todo"
 [[paper]]
 id = "gao2017-regular"
 family = 2
-order = 14
+order = 15
 authors = "Gao, Wormald"
 year = "2017"
 title = "Uniform Generation of Random Regular Graphs"
@@ -317,7 +329,7 @@ builds_on = ["mckay1990"]
 [[paper]]
 id = "fosdick2018"
 family = 2
-order = 15
+order = 16
 authors = "Fosdick, Larremore, Nishimura, Ugander"
 year = "2018"
 title = "Configuring Random Graph Models with Fixed Degree Sequences"
@@ -332,7 +344,7 @@ builds_on = ["peixoto2012"]
 [[paper]]
 id = "arman2021"
 family = 2
-order = 16
+order = 17
 authors = "Arman, Gao, Wormald"
 year = "2021"
 title = "Fast uniform generation of random graphs with given degree sequences"
@@ -345,7 +357,7 @@ builds_on = ["gao2017-regular"]
 [[paper]]
 id = "erdos2022"
 family = 2
-order = 17
+order = 18
 authors = "Erdős et al."
 year = "2022"
 title = "The mixing time of switch Markov chains: A unified approach"
