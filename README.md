@@ -29,12 +29,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Independent edges and scalable generation](#1-independent-edges-and-scalable-generation) | 6 | 0 | 0 | 0 | 6 |
-| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 17 | 0 | 0 | 0 | 17 |
+| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 17 | 1 | 0 | 0 | 16 |
 | [3. Degree and block constraints](#3-degree-and-block-constraints) | 8 | 0 | 0 | 0 | 8 |
 | [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 7 | 0 | 0 | 0 | 7 |
 | [5. Reproducing an observed network](#5-reproducing-an-observed-network) | 3 | 0 | 0 | 0 | 3 |
 | [6. Geometric generators](#6-geometric-generators) | 6 | 0 | 0 | 0 | 6 |
-| **All** | **47** | **0** | **0** | **0** | **47** |
+| **All** | **47** | **1** | **0** | **0** | **46** |
 
 <!-- END catalog:summary -->
 
@@ -77,7 +77,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Greenhill (2015), [The switch Markov chain for sampling irregular graphs (Extended Abstract)](https://doi.org/10.1137/1.9781611973730.103)
 - [ ] Viger, Latapy (2016), [Efficient and simple generation of random simple connected graphs with prescribed degree sequence](https://doi.org/10.1093/comnet/cnv013)
 - [ ] Gao, Wormald (2017), [Uniform Generation of Random Regular Graphs](https://doi.org/10.1137/15M1052779)
-- [ ] ★ Fosdick, Larremore, Nishimura, Ugander (2018), [Configuring Random Graph Models with Fixed Degree Sequences](https://doi.org/10.1137/16M1087175)
+- [x] ★ Fosdick, Larremore, Nishimura, Ugander (2018), [Configuring Random Graph Models with Fixed Degree Sequences](https://doi.org/10.1137/16M1087175): [lean4-fosdick2018](https://github.com/formal-network-science/lean4-fosdick2018)
 - [ ] Arman, Gao, Wormald (2021), [Fast uniform generation of random graphs with given degree sequences](https://doi.org/10.1002/rsa.21004)
 - [ ] Erdős et al. (2022), [The mixing time of switch Markov chains: A unified approach](https://doi.org/10.1016/j.ejc.2021.103421)
 

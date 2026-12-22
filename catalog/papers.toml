@@ -324,8 +324,10 @@ title = "Configuring Random Graph Models with Fixed Degree Sequences"
 url = "https://doi.org/10.1137/16M1087175"
 kind = "theory+method"
 root = "Fosdick2018"
-status = "todo"
+status = "formalized"
+commit = "e59be5776a7675d1759b336c883606ce25afec58"
 starred = true
+builds_on = ["peixoto2012"]
 
 [[paper]]
 id = "arman2021"
