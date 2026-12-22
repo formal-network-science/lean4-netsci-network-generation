@@ -28,13 +28,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Independent edges and scalable generation](#1-independent-edges-and-scalable-generation) | 3 | 0 | 0 | 0 | 3 |
-| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 3 | 0 | 0 | 0 | 3 |
-| [3. Degree and block constraints](#3-degree-and-block-constraints) | 2 | 0 | 0 | 0 | 2 |
-| [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 4 | 0 | 0 | 0 | 4 |
-| [5. Reproducing an observed network](#5-reproducing-an-observed-network) | 2 | 0 | 0 | 0 | 2 |
-| [6. Geometric generators](#6-geometric-generators) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **16** | **0** | **0** | **0** | **16** |
+| [1. Independent edges and scalable generation](#1-independent-edges-and-scalable-generation) | 6 | 0 | 0 | 0 | 6 |
+| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 17 | 0 | 0 | 0 | 17 |
+| [3. Degree and block constraints](#3-degree-and-block-constraints) | 8 | 0 | 0 | 0 | 8 |
+| [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 7 | 0 | 0 | 0 | 7 |
+| [5. Reproducing an observed network](#5-reproducing-an-observed-network) | 3 | 0 | 0 | 0 | 3 |
+| [6. Geometric generators](#6-geometric-generators) | 6 | 0 | 0 | 0 | 6 |
+| **All** | **47** | **0** | **0** | **0** | **47** |
 
 <!-- END catalog:summary -->
 
@@ -54,37 +54,68 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Independent edges and scalable generation
 
-- [ ] Batagelj, Brandes (2005), [Efficient generation of large random networks](https://doi.org/10.1103/PhysRevE.71.036113)
+- [ ] Chakrabarti, Zhan, Faloutsos (2004), [R-MAT: A Recursive Model for Graph Mining](https://doi.org/10.1137/1.9781611972740.43)
+- [ ] ★ Batagelj, Brandes (2005), [Efficient generation of large random networks](https://doi.org/10.1103/PhysRevE.71.036113)
+- [ ] Leskovec, Chakrabarti, Kleinberg, Faloutsos, Ghahramani (2010), [Kronecker Graphs: An Approach to Modeling Networks](https://www.jmlr.org/papers/v11/leskovec10a.html)
 - [ ] ★ Miller, Hagberg (2011), [Efficient Generation of Networks with Given Expected Degrees](https://doi.org/10.1007/978-3-642-21286-4_10)
 - [ ] Sanders, Schulz (2016), [Scalable generation of scale-free graphs](https://doi.org/10.1016/j.ipl.2016.02.004)
+- [ ] Funke et al. (2019), [Communication-free massively distributed graph generation](https://doi.org/10.1016/j.jpdc.2019.03.011)
 
 ### 2. Fixed degrees and configuration models
 
+- [ ] ★ Jerrum, Sinclair (1990), [Fast uniform generation of regular graphs](https://doi.org/10.1016/0304-3975(90)90164-D)
+- [ ] ★ McKay, Wormald (1990), [Uniform generation of random regular graphs of moderate degree](https://doi.org/10.1016/0196-6774(90)90029-E)
 - [ ] Steger, Wormald (1999), [Generating Random Regular Graphs Quickly](https://doi.org/10.1017/S0963548399003867)
+- [ ] Kannan, Tetali, Vempala (1999), [Simple Markov-chain algorithms for generating bipartite graphs and tournaments](https://doi.org/10.1002/(sici)1098-2418(199907)14:4<293::aid-rsa1>3.0.co;2-g)
+- [ ] Maslov, Sneppen (2002), [Specificity and Stability in Topology of Protein Networks](https://doi.org/10.1126/science.1065103)
+- [ ] Milo, Kashtan, Itzkovitz, Newman, Alon (2003), [On the uniform generation of random graphs with prescribed degree sequences](https://arxiv.org/abs/cond-mat/0312028)
+- [ ] Kim, Vu (2006), [Generating Random Regular Graphs](https://doi.org/10.1007/s00493-006-0037-7)
+- [ ] Cooper, Dyer, Greenhill (2007), [Sampling Regular Graphs and a Peer-to-Peer Network](https://doi.org/10.1017/S0963548306007978)
 - [ ] Bayati, Kim, Saberi (2010), [A Sequential Algorithm for Generating Random Graphs](https://doi.org/10.1007/s00453-009-9340-1)
+- [ ] Del Genio, Kim, Toroczkai, Bassler (2010), [Efficient and Exact Sampling of Simple Graphs with Given Arbitrary Degree Sequence](https://doi.org/10.1371/journal.pone.0010012)
+- [ ] Blitzstein, Diaconis (2011), [A Sequential Importance Sampling Algorithm for Generating Random Graphs with Prescribed Degrees](https://doi.org/10.1080/15427951.2010.557277)
+- [ ] Greenhill (2015), [The switch Markov chain for sampling irregular graphs (Extended Abstract)](https://doi.org/10.1137/1.9781611973730.103)
+- [ ] Viger, Latapy (2016), [Efficient and simple generation of random simple connected graphs with prescribed degree sequence](https://doi.org/10.1093/comnet/cnv013)
+- [ ] Gao, Wormald (2017), [Uniform Generation of Random Regular Graphs](https://doi.org/10.1137/15M1052779)
 - [ ] ★ Fosdick, Larremore, Nishimura, Ugander (2018), [Configuring Random Graph Models with Fixed Degree Sequences](https://doi.org/10.1137/16M1087175)
+- [ ] Arman, Gao, Wormald (2021), [Fast uniform generation of random graphs with given degree sequences](https://doi.org/10.1002/rsa.21004)
+- [ ] Erdős et al. (2022), [The mixing time of switch Markov chains: A unified approach](https://doi.org/10.1016/j.ejc.2021.103421)
 
 ### 3. Degree and block constraints
 
+- [ ] ★ Newman (2002), [Assortative Mixing in Networks](https://doi.org/10.1103/PhysRevLett.89.208701)
+- [ ] Newman (2003), [Mixing patterns in networks](https://doi.org/10.1103/PhysRevE.67.026126)
+- [ ] Mahadevan, Krioukov, Fall, Vahdat (2006), [Systematic topology analysis and generation using degree correlations](https://doi.org/10.1145/1151659.1159930)
+- [ ] ★ Stanton, Pinar (2012), [Constructing and sampling graphs with a prescribed joint degree distribution](https://doi.org/10.1145/2133803.2330086)
+- [ ] Bassler, Del Genio, Erdős, Miklós, Toroczkai (2015), [Exact sampling of graphs with prescribed degree correlations](https://doi.org/10.1088/1367-2630/17/8/083052)
+- [ ] Czabarka, Dutle, Erdős, Miklós (2015), [On realizations of a joint degree matrix](https://doi.org/10.1016/j.dam.2014.10.012)
 - [ ] Preti, Riondato, Gionis, De Francisci Morales (2025), [Polaris: Sampling from the Multigraph Configuration Model with Prescribed Color Assortativity](https://doi.org/10.1145/3701551.3703560)
 - [ ] Almendra-Hernández, De Loera, Petrović (2026), [Irreducible Markov chains on spaces of graphs with fixed degree-color sequences](https://doi.org/10.2140/astat.2026.17.101)
 
 ### 4. Planted benchmarks and outliers
 
 - [ ] ★ Lancichinetti, Fortunato, Radicchi (2008), [Benchmark graphs for testing community detection algorithms](https://doi.org/10.1103/PhysRevE.78.046110)
-- [ ] Kamiński, Prałat, Théberge (2021), [Artificial Benchmark for Community Detection (ABCD): Fast random graph model with community structure](https://doi.org/10.1017/nws.2020.45)
+- [ ] Lancichinetti, Fortunato (2009), [Benchmarks for testing community detection algorithms on directed and weighted graphs with overlapping communities](https://doi.org/10.1103/PhysRevE.80.016118)
+- [ ] ★ Kamiński, Prałat, Théberge (2021), [Artificial Benchmark for Community Detection (ABCD): Fast random graph model with community structure](https://doi.org/10.1017/nws.2020.45)
+- [ ] Kamiński, Olczak, Pankratz, Prałat, Théberge (2022), [Properties and Performance of the ABCDe Random Graph Model with Community Structure](https://doi.org/10.1016/j.bdr.2022.100348)
 - [ ] Kamiński, Prałat, Théberge (2023), [Artificial benchmark for community detection with outliers (ABCD+o)](https://doi.org/10.1007/s41109-023-00552-9)
+- [ ] Kamiński, Prałat, Théberge (2023), [Hypergraph Artificial Benchmark for Community Detection (h–ABCD)](https://doi.org/10.1093/comnet/cnad028)
 - [ ] Barrett et al. (2026), [The artificial benchmark for community detection with outliers and overlapping communities (ABCD+o²)](https://doi.org/10.1093/comnet/cnag023)
 
 ### 5. Reproducing an observed network
 
+- [ ] Kolda, Pinar, Plantenga, Seshadhri (2014), [A Scalable Generative Graph Model with Community Structure](https://doi.org/10.1137/130914218)
 - [ ] ★ Vu-Le, Anne, Chacko, Warnow (2025), [EC-SBM synthetic network generator](https://doi.org/10.1007/s41109-025-00701-2)
 - [ ] Anne et al. (2025), [RECCS: Realistic Cluster Connectivity Simulator for Synthetic Network Generation](https://doi.org/10.1142/S0219525925400041)
 
 ### 6. Geometric generators
 
+- [ ] Serrano, Krioukov, Boguñá (2008), [Self-Similarity of Complex Networks and Hidden Metric Spaces](https://doi.org/10.1103/PhysRevLett.100.078701)
+- [ ] Boguñá, Papadopoulos, Krioukov (2010), [Sustaining the Internet with hyperbolic mapping](https://doi.org/10.1038/ncomms1063)
 - [ ] ★ Papadopoulos et al. (2012), [Popularity versus similarity in growing networks](https://doi.org/10.1038/nature11459)
+- [ ] Zuev, Boguñá, Bianconi, Krioukov (2015), [Emergence of Soft Communities from Geometric Preferential Attachment](https://doi.org/10.1038/srep09421)
 - [ ] Muscoloni, Cannistraci (2018), [A nonuniform popularity-similarity optimization (nPSO) model to efficiently generate realistic complex networks with communities](https://doi.org/10.1088/1367-2630/aac06f)
+- [ ] Bringmann, Keusch, Lengler (2019), [Geometric inhomogeneous random graphs](https://doi.org/10.1016/j.tcs.2018.08.014)
 
 <!-- END catalog:papers -->
 

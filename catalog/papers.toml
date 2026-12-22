@@ -62,9 +62,22 @@ title = "Geometric generators"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "batagelj2005"
+id = "r-mat"
 family = 1
 order = 1
+short = "R-MAT"
+authors = "Chakrabarti, Zhan, Faloutsos"
+year = "2004"
+title = "R-MAT: A Recursive Model for Graph Mining"
+url = "https://doi.org/10.1137/1.9781611972740.43"
+kind = "method"
+root = "RMat"
+status = "todo"
+
+[[paper]]
+id = "batagelj2005"
+family = 1
+order = 2
 authors = "Batagelj, Brandes"
 year = "2005"
 title = "Efficient generation of large random networks"
@@ -72,11 +85,25 @@ url = "https://doi.org/10.1103/PhysRevE.71.036113"
 kind = "theory+algorithm"
 root = "Batagelj2005"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "leskovec2010"
+family = 1
+order = 3
+authors = "Leskovec, Chakrabarti, Kleinberg, Faloutsos, Ghahramani"
+year = "2010"
+title = "Kronecker Graphs: An Approach to Modeling Networks"
+url = "https://www.jmlr.org/papers/v11/leskovec10a.html"
+kind = "theory+method"
+root = "Leskovec2010"
+status = "todo"
+note = "Journal of Machine Learning Research 11 (2010), 985-1042."
 
 [[paper]]
 id = "miller2011"
 family = 1
-order = 2
+order = 4
 authors = "Miller, Hagberg"
 year = "2011"
 title = "Efficient Generation of Networks with Given Expected Degrees"
@@ -90,7 +117,7 @@ starred = true
 [[paper]]
 id = "sanders2016"
 family = 1
-order = 3
+order = 5
 authors = "Sanders, Schulz"
 year = "2016"
 title = "Scalable generation of scale-free graphs"
@@ -99,14 +126,52 @@ kind = "theory+algorithm"
 root = "Sanders2016"
 status = "todo"
 
+[[paper]]
+id = "funke2019-generation"
+family = 1
+order = 6
+authors = "Funke et al."
+year = "2019"
+title = "Communication-free massively distributed graph generation"
+url = "https://doi.org/10.1016/j.jpdc.2019.03.011"
+kind = "theory+algorithm"
+root = "Funke2019Generation"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 2. Fixed degrees and configuration models
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "steger1999"
+id = "jerrum1990"
 family = 2
 order = 1
+authors = "Jerrum, Sinclair"
+year = "1990"
+title = "Fast uniform generation of regular graphs"
+url = "https://doi.org/10.1016/0304-3975(90)90164-D"
+kind = "theory+algorithm"
+root = "Jerrum1990"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "mckay1990"
+family = 2
+order = 2
+authors = "McKay, Wormald"
+year = "1990"
+title = "Uniform generation of random regular graphs of moderate degree"
+url = "https://doi.org/10.1016/0196-6774(90)90029-E"
+kind = "theory+algorithm"
+root = "Mckay1990"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "steger1999"
+family = 2
+order = 3
 authors = "Steger, Wormald"
 year = "1999"
 title = "Generating Random Regular Graphs Quickly"
@@ -116,9 +181,70 @@ root = "Steger1999"
 status = "todo"
 
 [[paper]]
+id = "kannan1999"
+family = 2
+order = 4
+authors = "Kannan, Tetali, Vempala"
+year = "1999"
+title = "Simple Markov-chain algorithms for generating bipartite graphs and tournaments"
+url = "https://doi.org/10.1002/(sici)1098-2418(199907)14:4<293::aid-rsa1>3.0.co;2-g"
+kind = "theory+algorithm"
+root = "Kannan1999"
+status = "todo"
+
+[[paper]]
+id = "maslov2002"
+family = 2
+order = 5
+authors = "Maslov, Sneppen"
+year = "2002"
+title = "Specificity and Stability in Topology of Protein Networks"
+url = "https://doi.org/10.1126/science.1065103"
+kind = "method+empirical"
+root = "Maslov2002"
+status = "todo"
+
+[[paper]]
+id = "milo2003"
+family = 2
+order = 6
+authors = "Milo, Kashtan, Itzkovitz, Newman, Alon"
+year = "2003"
+title = "On the uniform generation of random graphs with prescribed degree sequences"
+url = "https://arxiv.org/abs/cond-mat/0312028"
+kind = "method+empirical"
+root = "Milo2003"
+status = "todo"
+note = "A preprint, on arXiv only (cond-mat/0312028)."
+
+[[paper]]
+id = "kim2006"
+family = 2
+order = 7
+authors = "Kim, Vu"
+year = "2006"
+title = "Generating Random Regular Graphs"
+url = "https://doi.org/10.1007/s00493-006-0037-7"
+kind = "theory"
+root = "Kim2006"
+status = "todo"
+
+[[paper]]
+id = "cooper2007"
+family = 2
+order = 8
+authors = "Cooper, Dyer, Greenhill"
+year = "2007"
+title = "Sampling Regular Graphs and a Peer-to-Peer Network"
+url = "https://doi.org/10.1017/S0963548306007978"
+kind = "theory"
+root = "Cooper2007"
+status = "todo"
+
+[[paper]]
 id = "bayati2010"
 family = 2
-order = 2
+order = 9
 authors = "Bayati, Kim, Saberi"
 year = "2010"
 title = "A Sequential Algorithm for Generating Random Graphs"
@@ -128,9 +254,70 @@ root = "Bayati2010"
 status = "todo"
 
 [[paper]]
+id = "del-genio2010"
+family = 2
+order = 10
+authors = "Del Genio, Kim, Toroczkai, Bassler"
+year = "2010"
+title = "Efficient and Exact Sampling of Simple Graphs with Given Arbitrary Degree Sequence"
+url = "https://doi.org/10.1371/journal.pone.0010012"
+kind = "theory+algorithm"
+root = "DelGenio2010"
+status = "todo"
+
+[[paper]]
+id = "blitzstein2011"
+family = 2
+order = 11
+authors = "Blitzstein, Diaconis"
+year = "2011"
+title = "A Sequential Importance Sampling Algorithm for Generating Random Graphs with Prescribed Degrees"
+url = "https://doi.org/10.1080/15427951.2010.557277"
+kind = "theory+algorithm"
+root = "Blitzstein2011"
+status = "todo"
+
+[[paper]]
+id = "greenhill2015"
+family = 2
+order = 12
+authors = "Greenhill"
+year = "2015"
+title = "The switch Markov chain for sampling irregular graphs (Extended Abstract)"
+url = "https://doi.org/10.1137/1.9781611973730.103"
+kind = "theory"
+root = "Greenhill2015"
+status = "todo"
+
+[[paper]]
+id = "viger2016"
+family = 2
+order = 13
+authors = "Viger, Latapy"
+year = "2016"
+title = "Efficient and simple generation of random simple connected graphs with prescribed degree sequence"
+url = "https://doi.org/10.1093/comnet/cnv013"
+kind = "method"
+root = "Viger2016"
+status = "todo"
+
+[[paper]]
+id = "gao2017-regular"
+family = 2
+order = 14
+authors = "Gao, Wormald"
+year = "2017"
+title = "Uniform Generation of Random Regular Graphs"
+url = "https://doi.org/10.1137/15M1052779"
+kind = "theory+algorithm"
+root = "Gao2017Regular"
+status = "todo"
+builds_on = ["mckay1990"]
+
+[[paper]]
 id = "fosdick2018"
 family = 2
-order = 3
+order = 15
 authors = "Fosdick, Larremore, Nishimura, Ugander"
 year = "2018"
 title = "Configuring Random Graph Models with Fixed Degree Sequences"
@@ -140,14 +327,113 @@ root = "Fosdick2018"
 status = "todo"
 starred = true
 
+[[paper]]
+id = "arman2021"
+family = 2
+order = 16
+authors = "Arman, Gao, Wormald"
+year = "2021"
+title = "Fast uniform generation of random graphs with given degree sequences"
+url = "https://doi.org/10.1002/rsa.21004"
+kind = "theory+algorithm"
+root = "Arman2021"
+status = "todo"
+builds_on = ["gao2017-regular"]
+
+[[paper]]
+id = "erdos2022"
+family = 2
+order = 17
+authors = "Erdős et al."
+year = "2022"
+title = "The mixing time of switch Markov chains: A unified approach"
+url = "https://doi.org/10.1016/j.ejc.2021.103421"
+kind = "theory"
+root = "Erdos2022"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 3. Degree and block constraints
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "polaris"
+id = "newman2002"
 family = 3
 order = 1
+authors = "Newman"
+year = "2002"
+title = "Assortative Mixing in Networks"
+url = "https://doi.org/10.1103/PhysRevLett.89.208701"
+kind = "theory+empirical"
+root = "Newman2002"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "newman2003-mixing"
+family = 3
+order = 2
+authors = "Newman"
+year = "2003"
+title = "Mixing patterns in networks"
+url = "https://doi.org/10.1103/PhysRevE.67.026126"
+kind = "theory+empirical"
+root = "Newman2003Mixing"
+status = "todo"
+
+[[paper]]
+id = "mahadevan2006"
+family = 3
+order = 3
+authors = "Mahadevan, Krioukov, Fall, Vahdat"
+year = "2006"
+title = "Systematic topology analysis and generation using degree correlations"
+url = "https://doi.org/10.1145/1151659.1159930"
+kind = "method"
+root = "Mahadevan2006"
+status = "todo"
+
+[[paper]]
+id = "stanton2012"
+family = 3
+order = 4
+authors = "Stanton, Pinar"
+year = "2012"
+title = "Constructing and sampling graphs with a prescribed joint degree distribution"
+url = "https://doi.org/10.1145/2133803.2330086"
+kind = "theory+algorithm"
+root = "Stanton2012"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "bassler2015"
+family = 3
+order = 5
+authors = "Bassler, Del Genio, Erdős, Miklós, Toroczkai"
+year = "2015"
+title = "Exact sampling of graphs with prescribed degree correlations"
+url = "https://doi.org/10.1088/1367-2630/17/8/083052"
+kind = "theory+algorithm"
+root = "Bassler2015"
+status = "todo"
+
+[[paper]]
+id = "czabarka2015"
+family = 3
+order = 6
+authors = "Czabarka, Dutle, Erdős, Miklós"
+year = "2015"
+title = "On realizations of a joint degree matrix"
+url = "https://doi.org/10.1016/j.dam.2014.10.012"
+kind = "theory"
+root = "Czabarka2015"
+status = "todo"
+
+[[paper]]
+id = "polaris"
+family = 3
+order = 7
 short = "Polaris"
 authors = "Preti, Riondato, Gionis, De Francisci Morales"
 year = "2025"
@@ -160,7 +446,7 @@ status = "todo"
 [[paper]]
 id = "almendra-hernandez2026"
 family = 3
-order = 2
+order = 8
 authors = "Almendra-Hernández, De Loera, Petrović"
 year = "2026"
 title = "Irreducible Markov chains on spaces of graphs with fixed degree-color sequences"
@@ -189,9 +475,22 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "abcd"
+id = "lancichinetti2009-benchmarks"
 family = 4
 order = 2
+authors = "Lancichinetti, Fortunato"
+year = "2009"
+title = "Benchmarks for testing community detection algorithms on directed and weighted graphs with overlapping communities"
+url = "https://doi.org/10.1103/PhysRevE.80.016118"
+kind = "method"
+root = "Lancichinetti2009Benchmarks"
+status = "todo"
+builds_on = ["lfr"]
+
+[[paper]]
+id = "abcd"
+family = 4
+order = 3
 short = "ABCD"
 authors = "Kamiński, Prałat, Théberge"
 year = "2021"
@@ -200,11 +499,26 @@ url = "https://doi.org/10.1017/nws.2020.45"
 kind = "method"
 root = "Abcd"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "abcde"
+family = 4
+order = 4
+short = "ABCDe"
+authors = "Kamiński, Olczak, Pankratz, Prałat, Théberge"
+year = "2022"
+title = "Properties and Performance of the ABCDe Random Graph Model with Community Structure"
+url = "https://doi.org/10.1016/j.bdr.2022.100348"
+kind = "method"
+root = "Abcde"
+status = "todo"
+builds_on = ["abcd"]
 
 [[paper]]
 id = "abcd-o"
 family = 4
-order = 3
+order = 5
 short = "ABCD+o"
 authors = "Kamiński, Prałat, Théberge"
 year = "2023"
@@ -216,9 +530,23 @@ status = "todo"
 builds_on = ["abcd"]
 
 [[paper]]
+id = "h-abcd"
+family = 4
+order = 6
+short = "h-ABCD"
+authors = "Kamiński, Prałat, Théberge"
+year = "2023"
+title = "Hypergraph Artificial Benchmark for Community Detection (h–ABCD)"
+url = "https://doi.org/10.1093/comnet/cnad028"
+kind = "method"
+root = "HAbcd"
+status = "todo"
+builds_on = ["abcd"]
+
+[[paper]]
 id = "abcd-o2"
 family = 4
-order = 4
+order = 7
 short = "ABCD+o²"
 authors = "Barrett et al."
 year = "2026"
@@ -234,9 +562,22 @@ builds_on = ["abcd-o"]
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "ec-sbm"
+id = "bter"
 family = 5
 order = 1
+short = "BTER"
+authors = "Kolda, Pinar, Plantenga, Seshadhri"
+year = "2014"
+title = "A Scalable Generative Graph Model with Community Structure"
+url = "https://doi.org/10.1137/130914218"
+kind = "method"
+root = "Bter"
+status = "todo"
+
+[[paper]]
+id = "ec-sbm"
+family = 5
+order = 2
 short = "EC-SBM"
 authors = "Vu-Le, Anne, Chacko, Warnow"
 year = "2025"
@@ -250,7 +591,7 @@ starred = true
 [[paper]]
 id = "reccs"
 family = 5
-order = 2
+order = 3
 short = "RECCS"
 authors = "Anne et al."
 year = "2025"
@@ -265,9 +606,33 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "papadopoulos2012"
+id = "serrano2008"
 family = 6
 order = 1
+authors = "Serrano, Krioukov, Boguñá"
+year = "2008"
+title = "Self-Similarity of Complex Networks and Hidden Metric Spaces"
+url = "https://doi.org/10.1103/PhysRevLett.100.078701"
+kind = "theory"
+root = "Serrano2008"
+status = "todo"
+
+[[paper]]
+id = "boguna2010"
+family = 6
+order = 2
+authors = "Boguñá, Papadopoulos, Krioukov"
+year = "2010"
+title = "Sustaining the Internet with hyperbolic mapping"
+url = "https://doi.org/10.1038/ncomms1063"
+kind = "method+empirical"
+root = "Boguna2010"
+status = "todo"
+
+[[paper]]
+id = "papadopoulos2012"
+family = 6
+order = 3
 authors = "Papadopoulos et al."
 year = "2012"
 title = "Popularity versus similarity in growing networks"
@@ -278,9 +643,21 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "zuev2015"
+family = 6
+order = 4
+authors = "Zuev, Boguñá, Bianconi, Krioukov"
+year = "2015"
+title = "Emergence of Soft Communities from Geometric Preferential Attachment"
+url = "https://doi.org/10.1038/srep09421"
+kind = "theory+method"
+root = "Zuev2015"
+status = "todo"
+
+[[paper]]
 id = "npso"
 family = 6
-order = 2
+order = 5
 short = "nPSO"
 authors = "Muscoloni, Cannistraci"
 year = "2018"
@@ -290,3 +667,15 @@ kind = "method"
 root = "Npso"
 status = "todo"
 builds_on = ["papadopoulos2012"]
+
+[[paper]]
+id = "bringmann2019"
+family = 6
+order = 6
+authors = "Bringmann, Keusch, Lengler"
+year = "2019"
+title = "Geometric inhomogeneous random graphs"
+url = "https://doi.org/10.1016/j.tcs.2018.08.014"
+kind = "theory+algorithm"
+root = "Bringmann2019"
+status = "todo"
