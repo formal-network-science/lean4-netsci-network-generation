@@ -119,9 +119,21 @@ builds_on = ["batagelj2005"]
 starred = true
 
 [[paper]]
-id = "seshadhri2013"
+id = "mahdian2011"
 family = 1
 order = 5
+authors = "Mahdian, Xu"
+year = "2011"
+title = "Stochastic kronecker graphs"
+url = "https://doi.org/10.1002/rsa.20335"
+kind = "theory"
+root = "Mahdian2011"
+status = "todo"
+
+[[paper]]
+id = "seshadhri2013"
+family = 1
+order = 6
 authors = "Seshadhri, Pinar, Kolda"
 year = "2013"
 title = "An in-depth analysis of stochastic Kronecker graphs"
@@ -133,7 +145,7 @@ status = "todo"
 [[paper]]
 id = "sanders2016"
 family = 1
-order = 6
+order = 7
 authors = "Sanders, Schulz"
 year = "2016"
 title = "Scalable generation of scale-free graphs"
@@ -145,7 +157,7 @@ status = "todo"
 [[paper]]
 id = "funke2019-generation"
 family = 1
-order = 7
+order = 8
 authors = "Funke et al."
 year = "2019"
 title = "Communication-free massively distributed graph generation"
@@ -159,9 +171,21 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "wormald1984"
+id = "taylor1982"
 family = 2
 order = 1
+authors = "Taylor"
+year = "1982"
+title = "Switchings Constrained to 2-Connectivity in Simple Graphs"
+url = "https://doi.org/10.1137/0603011"
+kind = "theory"
+root = "Taylor1982"
+status = "todo"
+
+[[paper]]
+id = "wormald1984"
+family = 2
+order = 2
 authors = "Wormald"
 year = "1984"
 title = "Generating random regular graphs"
@@ -171,9 +195,21 @@ root = "Wormald1984"
 status = "todo"
 
 [[paper]]
+id = "wormald1987"
+family = 2
+order = 3
+authors = "Wormald"
+year = "1987"
+title = "Generating Random Unlabelled Graphs"
+url = "https://doi.org/10.1137/0216048"
+kind = "theory+algorithm"
+root = "Wormald1987"
+status = "todo"
+
+[[paper]]
 id = "jerrum1990"
 family = 2
-order = 2
+order = 4
 authors = "Jerrum, Sinclair"
 year = "1990"
 title = "Fast uniform generation of regular graphs"
@@ -186,7 +222,7 @@ starred = true
 [[paper]]
 id = "mckay1990"
 family = 2
-order = 3
+order = 5
 authors = "McKay, Wormald"
 year = "1990"
 title = "Uniform generation of random regular graphs of moderate degree"
@@ -199,7 +235,7 @@ starred = true
 [[paper]]
 id = "mckay1991-uniform"
 family = 2
-order = 4
+order = 6
 authors = "McKay, Wormald"
 year = "1991"
 title = "Uniform generation of random Latin rectangles"
@@ -212,7 +248,7 @@ note = "Journal of Combinatorial Mathematics and Combinatorial Computing 9 (1991
 [[paper]]
 id = "diaconis1995"
 family = 2
-order = 5
+order = 7
 authors = "Diaconis, Gangolli"
 year = "1995"
 title = "Rectangular Arrays with Fixed Margins"
@@ -225,7 +261,7 @@ note = "In Discrete Probability and Algorithms, The IMA Volumes in Mathematics a
 [[paper]]
 id = "steger1999"
 family = 2
-order = 6
+order = 8
 authors = "Steger, Wormald"
 year = "1999"
 title = "Generating Random Regular Graphs Quickly"
@@ -237,7 +273,7 @@ status = "todo"
 [[paper]]
 id = "kannan1999"
 family = 2
-order = 7
+order = 9
 authors = "Kannan, Tetali, Vempala"
 year = "1999"
 title = "Simple Markov-chain algorithms for generating bipartite graphs and tournaments"
@@ -249,7 +285,7 @@ status = "todo"
 [[paper]]
 id = "dyer2000"
 family = 2
-order = 8
+order = 10
 authors = "Dyer, Greenhill"
 year = "2000"
 title = "Polynomial-time counting and sampling of two-rowed contingency tables"
@@ -261,7 +297,7 @@ status = "todo"
 [[paper]]
 id = "maslov2002"
 family = 2
-order = 9
+order = 11
 authors = "Maslov, Sneppen"
 year = "2002"
 title = "Specificity and Stability in Topology of Protein Networks"
@@ -273,7 +309,7 @@ status = "todo"
 [[paper]]
 id = "milo2003"
 family = 2
-order = 10
+order = 12
 authors = "Milo, Kashtan, Itzkovitz, Newman, Alon"
 year = "2003"
 title = "On the uniform generation of random graphs with prescribed degree sequences"
@@ -284,9 +320,34 @@ status = "todo"
 note = "A preprint, on arXiv only (cond-mat/0312028)."
 
 [[paper]]
+id = "gkantsidis2003-markov"
+family = 2
+order = 13
+authors = "Gkantsidis, Mihail, Zegura"
+year = "2003"
+title = "The Markov chain simulation method for generating connected power law random graphs"
+url = "https://dblp.org/rec/conf/alenex/GkantsidisMMZ03"
+kind = "method"
+root = "Gkantsidis2003Markov"
+status = "todo"
+note = "In the 5th Workshop on Algorithm Engineering and Experiments (ALENEX 2003), pp. 16-25."
+
+[[paper]]
+id = "kim2004"
+family = 2
+order = 14
+authors = "Kim, Vu"
+year = "2004"
+title = "Sandwiching random graphs: universality between random graph models"
+url = "https://doi.org/10.1016/j.aim.2003.10.007"
+kind = "theory"
+root = "Kim2004"
+status = "todo"
+
+[[paper]]
 id = "chen2005"
 family = 2
-order = 11
+order = 15
 authors = "Chen, Diaconis, Holmes, Liu"
 year = "2005"
 title = "Sequential Monte Carlo Methods for Statistical Analysis of Tables"
@@ -296,9 +357,21 @@ root = "Chen2005"
 status = "todo"
 
 [[paper]]
+id = "artzy-randrup2005"
+family = 2
+order = 16
+authors = "Artzy-Randrup, Stone"
+year = "2005"
+title = "Generating uniformly distributed random networks"
+url = "https://doi.org/10.1103/physreve.72.056708"
+kind = "method"
+root = "ArtzyRandrup2005"
+status = "todo"
+
+[[paper]]
 id = "kim2006"
 family = 2
-order = 12
+order = 17
 authors = "Kim, Vu"
 year = "2006"
 title = "Generating Random Regular Graphs"
@@ -310,7 +383,7 @@ status = "todo"
 [[paper]]
 id = "feder2006"
 family = 2
-order = 13
+order = 18
 authors = "Feder, Guetz, Mihail, Saberi"
 year = "2006"
 title = "A Local Switch Markov Chain on Given Degree Graphs with Application in Connectivity of Peer-to-Peer Networks"
@@ -323,7 +396,7 @@ note = "In the 47th Annual IEEE Symposium on Foundations of Computer Science (FO
 [[paper]]
 id = "cooper2007"
 family = 2
-order = 14
+order = 19
 authors = "Cooper, Dyer, Greenhill"
 year = "2007"
 title = "Sampling Regular Graphs and a Peer-to-Peer Network"
@@ -335,7 +408,7 @@ status = "todo"
 [[paper]]
 id = "bezakova2007"
 family = 2
-order = 15
+order = 20
 authors = "Bezáková, Bhatnagar, Vigoda"
 year = "2007"
 title = "Sampling binary contingency tables with a greedy start"
@@ -345,9 +418,21 @@ root = "Bezakova2007"
 status = "todo"
 
 [[paper]]
+id = "verhelst2008"
+family = 2
+order = 21
+authors = "Verhelst"
+year = "2008"
+title = "An Efficient MCMC Algorithm to Sample Binary Matrices with Fixed Marginals"
+url = "https://doi.org/10.1007/s11336-008-9062-3"
+kind = "theory+algorithm"
+root = "Verhelst2008"
+status = "todo"
+
+[[paper]]
 id = "blanchet2009"
 family = 2
-order = 16
+order = 22
 authors = "Blanchet"
 year = "2009"
 title = "Efficient importance sampling for binary contingency tables"
@@ -359,7 +444,7 @@ status = "todo"
 [[paper]]
 id = "bayati2010"
 family = 2
-order = 17
+order = 23
 authors = "Bayati, Kim, Saberi"
 year = "2010"
 title = "A Sequential Algorithm for Generating Random Graphs"
@@ -371,7 +456,7 @@ status = "todo"
 [[paper]]
 id = "del-genio2010"
 family = 2
-order = 18
+order = 24
 authors = "Del Genio, Kim, Toroczkai, Bassler"
 year = "2010"
 title = "Efficient and Exact Sampling of Simple Graphs with Given Arbitrary Degree Sequence"
@@ -381,9 +466,34 @@ root = "DelGenio2010"
 status = "todo"
 
 [[paper]]
+id = "berger2010"
+family = 2
+order = 25
+authors = "Berger, Müller-Hannemann"
+year = "2010"
+title = "Uniform Sampling of Digraphs with a Fixed Degree Sequence"
+url = "https://doi.org/10.1007/978-3-642-16926-7_21"
+kind = "theory"
+root = "Berger2010"
+status = "todo"
+note = "In Graph-Theoretic Concepts in Computer Science (WG 2010), Lecture Notes in Computer Science 6410, pp. 220-231."
+
+[[paper]]
+id = "zhang2010"
+family = 2
+order = 26
+authors = "Zhang"
+year = "2010"
+title = "Traversability of graph space with given degree sequence under edge rewiring"
+url = "https://doi.org/10.1049/el.2010.3411"
+kind = "theory"
+root = "Zhang2010"
+status = "todo"
+
+[[paper]]
 id = "blitzstein2011"
 family = 2
-order = 19
+order = 27
 authors = "Blitzstein, Diaconis"
 year = "2011"
 title = "A Sequential Importance Sampling Algorithm for Generating Random Graphs with Prescribed Degrees"
@@ -395,7 +505,7 @@ status = "todo"
 [[paper]]
 id = "greenhill2011"
 family = 2
-order = 20
+order = 28
 authors = "Greenhill"
 year = "2011"
 title = "A Polynomial Bound on the Mixing Time of a Markov Chain for Sampling Regular Directed Graphs"
@@ -407,7 +517,7 @@ status = "todo"
 [[paper]]
 id = "squartini2011"
 family = 2
-order = 21
+order = 29
 authors = "Squartini, Garlaschelli"
 year = "2011"
 title = "Analytical maximum-likelihood method to detect patterns in real networks"
@@ -419,7 +529,7 @@ status = "todo"
 [[paper]]
 id = "kim2012"
 family = 2
-order = 22
+order = 30
 authors = "Kim, Del Genio, Bassler, Toroczkai"
 year = "2012"
 title = "Constructing and sampling directed graphs with given degree sequences"
@@ -431,7 +541,7 @@ status = "todo"
 [[paper]]
 id = "miklos2013"
 family = 2
-order = 23
+order = 31
 authors = "Miklós, Erdős, Soukup"
 year = "2013"
 title = "Towards Random Uniform Sampling of Bipartite Graphs with given Degree Sequence"
@@ -443,7 +553,7 @@ status = "todo"
 [[paper]]
 id = "miller2013"
 family = 2
-order = 24
+order = 32
 authors = "Miller, Harrison"
 year = "2013"
 title = "Exact sampling and counting for fixed-margin matrices"
@@ -455,7 +565,7 @@ status = "todo"
 [[paper]]
 id = "erdos2015"
 family = 2
-order = 25
+order = 33
 authors = "Erdős, Kiss, Miklós, Soukup"
 year = "2015"
 title = "Approximate counting of graphical realizations"
@@ -467,7 +577,7 @@ status = "todo"
 [[paper]]
 id = "erdos2015-decomposition"
 family = 2
-order = 26
+order = 34
 authors = "Erdős, Miklós, Toroczkai"
 year = "2015"
 title = "A Decomposition Based Proof for Fast Mixing of a Markov Chain over Balanced Realizations of a Joint Degree Matrix"
@@ -479,7 +589,7 @@ status = "todo"
 [[paper]]
 id = "squartini2015-unbiased"
 family = 2
-order = 27
+order = 35
 authors = "Squartini, Mastrandrea, Garlaschelli"
 year = "2015"
 title = "Unbiased sampling of network ensembles"
@@ -489,9 +599,21 @@ root = "Squartini2015Unbiased"
 status = "todo"
 
 [[paper]]
+id = "carstens2015"
+family = 2
+order = 36
+authors = "Carstens"
+year = "2015"
+title = "Proof of uniform sampling of binary matrices with fixed row sums and column sums for the fast Curveball algorithm"
+url = "https://doi.org/10.1103/physreve.91.042812"
+kind = "theory"
+root = "Carstens2015"
+status = "todo"
+
+[[paper]]
 id = "viger2016"
 family = 2
-order = 28
+order = 37
 authors = "Viger, Latapy"
 year = "2016"
 title = "Efficient and simple generation of random simple connected graphs with prescribed degree sequence"
@@ -503,7 +625,7 @@ status = "todo"
 [[paper]]
 id = "gao2017-regular"
 family = 2
-order = 29
+order = 38
 authors = "Gao, Wormald"
 year = "2017"
 title = "Uniform Generation of Random Regular Graphs"
@@ -516,7 +638,7 @@ builds_on = ["mckay1990"]
 [[paper]]
 id = "dyer2017"
 family = 2
-order = 30
+order = 39
 authors = "Dyer, Jerrum, Müller"
 year = "2017"
 title = "On the Switch Markov Chain for Perfect Matchings"
@@ -528,7 +650,7 @@ status = "todo"
 [[paper]]
 id = "fosdick2018"
 family = 2
-order = 31
+order = 40
 authors = "Fosdick, Larremore, Nishimura, Ugander"
 year = "2018"
 title = "Configuring Random Graph Models with Fixed Degree Sequences"
@@ -543,7 +665,7 @@ builds_on = ["peixoto2012"]
 [[paper]]
 id = "bayati2018"
 family = 2
-order = 32
+order = 41
 authors = "Bayati, Montanari, Saberi"
 year = "2018"
 title = "Generating Random Networks Without Short Cycles"
@@ -555,7 +677,7 @@ status = "todo"
 [[paper]]
 id = "carstens2018"
 family = 2
-order = 33
+order = 42
 authors = "Carstens, Kleer"
 year = "2018"
 title = "Speeding up switch Markov chains for sampling bipartite graphs with given degree sequence"
@@ -568,7 +690,7 @@ note = "In Approximation, Randomization, and Combinatorial Optimization. Algorit
 [[paper]]
 id = "erdos2018"
 family = 2
-order = 34
+order = 43
 authors = "Erdős, Mezei, Miklós, Soltész"
 year = "2018"
 title = "Efficiently sampling the realizations of bounded, irregular degree sequences of bipartite and directed graphs"
@@ -580,7 +702,7 @@ status = "todo"
 [[paper]]
 id = "erdos2018-classes"
 family = 2
-order = 35
+order = 44
 authors = "Erdős, Miklós, Toroczkai"
 year = "2018"
 title = "New Classes of Degree Sequences with Fast Mixing Swap Markov Chain Sampling"
@@ -592,7 +714,7 @@ status = "todo"
 [[paper]]
 id = "gao2018-uniform"
 family = 2
-order = 36
+order = 45
 authors = "Gao, Wormald"
 year = "2018"
 title = "Uniform generation of random graphs with power-law degree sequences"
@@ -605,7 +727,7 @@ note = "In the Twenty-Ninth Annual ACM-SIAM Symposium on Discrete Algorithms (SO
 [[paper]]
 id = "greenhill2018"
 family = 2
-order = 37
+order = 46
 authors = "Greenhill, Sfragara"
 year = "2018"
 title = "The switch Markov chain for sampling irregular graphs and digraphs"
@@ -617,7 +739,7 @@ status = "todo"
 [[paper]]
 id = "nishimura2018"
 family = 2
-order = 38
+order = 47
 authors = "Nishimura"
 year = "2018"
 title = "The connectivity of graphs of graphs with self-loops and a given degree sequence"
@@ -629,7 +751,7 @@ status = "todo"
 [[paper]]
 id = "cooper2019"
 family = 2
-order = 39
+order = 48
 authors = "Cooper, Dyer, Greenhill, Handley"
 year = "2019"
 title = "The flip Markov chain for connected regular graphs"
@@ -641,7 +763,7 @@ status = "todo"
 [[paper]]
 id = "amanatidis2020"
 family = 2
-order = 40
+order = 49
 authors = "Amanatidis, Kleer"
 year = "2020"
 title = "Rapid mixing of the switch Markov chain for strongly stable degree sequences"
@@ -653,7 +775,7 @@ status = "todo"
 [[paper]]
 id = "chodrow2020"
 family = 2
-order = 41
+order = 50
 authors = "Chodrow"
 year = "2020"
 title = "Configuration models of random hypergraphs"
@@ -665,7 +787,7 @@ status = "todo"
 [[paper]]
 id = "arman2021"
 family = 2
-order = 42
+order = 51
 authors = "Arman, Gao, Wormald"
 year = "2021"
 title = "Fast uniform generation of random graphs with given degree sequences"
@@ -678,7 +800,7 @@ builds_on = ["gao2017-regular"]
 [[paper]]
 id = "dyer2021"
 family = 2
-order = 43
+order = 52
 authors = "Dyer, Greenhill, Kleer, Ross, Stougie"
 year = "2021"
 title = "Sampling hypergraphs with given degrees"
@@ -690,7 +812,7 @@ status = "todo"
 [[paper]]
 id = "gao2021"
 family = 2
-order = 44
+order = 53
 authors = "Gao, Greenhill"
 year = "2021"
 title = "Mixing time of the switch Markov chain and stable degree sequences"
@@ -702,7 +824,7 @@ status = "todo"
 [[paper]]
 id = "greenhill2021"
 family = 2
-order = 45
+order = 54
 authors = "Greenhill"
 year = "2021"
 title = "Generating graphs randomly"
@@ -715,7 +837,7 @@ note = "In Surveys in Combinatorics 2021, London Mathematical Society Lecture No
 [[paper]]
 id = "horvat2021"
 family = 2
-order = 46
+order = 55
 authors = "Horvát, Modes"
 year = "2021"
 title = "Connectedness matters: construction and exact random sampling of connected networks"
@@ -727,7 +849,7 @@ status = "todo"
 [[paper]]
 id = "erdos2022"
 family = 2
-order = 47
+order = 56
 authors = "Erdős et al."
 year = "2022"
 title = "The mixing time of switch Markov chains: A unified approach"
@@ -739,7 +861,7 @@ status = "todo"
 [[paper]]
 id = "tikhomirov2023"
 family = 2
-order = 48
+order = 57
 authors = "Tikhomirov, Youssef"
 year = "2023"
 title = "Sharp Poincaré and log-Sobolev inequalities for the switch chain on regular bipartite graphs"
@@ -751,7 +873,7 @@ status = "todo"
 [[paper]]
 id = "amanatidis2024"
 family = 2
-order = 49
+order = 58
 authors = "Amanatidis, Kleer"
 year = "2024"
 title = "Approximate Sampling and Counting of Graphs with Near-Regular Degree Intervals"
@@ -763,7 +885,7 @@ status = "todo"
 [[paper]]
 id = "arman2024"
 family = 2
-order = 50
+order = 59
 authors = "Arman, Gao, Wormald"
 year = "2024"
 title = "Linear-time uniform generation of random sparse contingency tables with specified marginals"
@@ -775,7 +897,7 @@ status = "todo"
 [[paper]]
 id = "erdos2024"
 family = 2
-order = 51
+order = 60
 authors = "Erdős, Mezei, Miklós"
 year = "2024"
 title = "Approximate Sampling of Graphs with Near-P-Stable Degree Intervals"
@@ -787,7 +909,7 @@ status = "todo"
 [[paper]]
 id = "cooper2025"
 family = 2
-order = 52
+order = 61
 authors = "Cooper, Dyer, Greenhill"
 year = "2025"
 title = "Triangle Processes on Graphs With Given Degree Sequence"
@@ -799,7 +921,7 @@ status = "todo"
 [[paper]]
 id = "erdos2025"
 family = 2
-order = 53
+order = 62
 authors = "Erdős, Miklós, Soukup"
 year = "2025"
 title = "Fully graphic degree sequences and P-stable degree sequences"
@@ -811,7 +933,7 @@ status = "todo"
 [[paper]]
 id = "van-ieperen2025"
 family = 2
-order = 54
+order = 63
 authors = "van Ieperen, Kryven"
 year = "2025"
 title = "Sequential Stub Matching for Asymptotically Uniform Generation of Directed Graphs with a Given Degree Sequence"
@@ -823,7 +945,7 @@ status = "todo"
 [[paper]]
 id = "kraakman2026"
 family = 2
-order = 55
+order = 64
 authors = "Kraakman, Stegehuis"
 year = "2026"
 title = "Uniformly sampling random directed hypergraphs with fixed degrees"
