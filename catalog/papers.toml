@@ -290,21 +290,9 @@ root = "Blitzstein2011"
 status = "todo"
 
 [[paper]]
-id = "greenhill2015"
-family = 2
-order = 13
-authors = "Greenhill"
-year = "2015"
-title = "The switch Markov chain for sampling irregular graphs (Extended Abstract)"
-url = "https://doi.org/10.1137/1.9781611973730.103"
-kind = "theory"
-root = "Greenhill2015"
-status = "todo"
-
-[[paper]]
 id = "viger2016"
 family = 2
-order = 14
+order = 13
 authors = "Viger, Latapy"
 year = "2016"
 title = "Efficient and simple generation of random simple connected graphs with prescribed degree sequence"
@@ -316,7 +304,7 @@ status = "todo"
 [[paper]]
 id = "gao2017-regular"
 family = 2
-order = 15
+order = 14
 authors = "Gao, Wormald"
 year = "2017"
 title = "Uniform Generation of Random Regular Graphs"
@@ -329,7 +317,7 @@ builds_on = ["mckay1990"]
 [[paper]]
 id = "fosdick2018"
 family = 2
-order = 16
+order = 15
 authors = "Fosdick, Larremore, Nishimura, Ugander"
 year = "2018"
 title = "Configuring Random Graph Models with Fixed Degree Sequences"
@@ -344,7 +332,7 @@ builds_on = ["peixoto2012"]
 [[paper]]
 id = "arman2021"
 family = 2
-order = 17
+order = 16
 authors = "Arman, Gao, Wormald"
 year = "2021"
 title = "Fast uniform generation of random graphs with given degree sequences"
@@ -357,7 +345,7 @@ builds_on = ["gao2017-regular"]
 [[paper]]
 id = "erdos2022"
 family = 2
-order = 18
+order = 17
 authors = "Erdős et al."
 year = "2022"
 title = "The mixing time of switch Markov chains: A unified approach"

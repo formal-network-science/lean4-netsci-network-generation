@@ -29,12 +29,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Independent edges and scalable generation](#1-independent-edges-and-scalable-generation) | 6 | 0 | 0 | 0 | 6 |
-| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 18 | 1 | 0 | 0 | 17 |
+| [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 17 | 1 | 0 | 0 | 16 |
 | [3. Degree and block constraints](#3-degree-and-block-constraints) | 8 | 0 | 0 | 0 | 8 |
 | [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 7 | 0 | 0 | 0 | 7 |
 | [5. Reproducing an observed network](#5-reproducing-an-observed-network) | 3 | 0 | 0 | 0 | 3 |
 | [6. Geometric generators](#6-geometric-generators) | 6 | 0 | 0 | 0 | 6 |
-| **All** | **48** | **1** | **0** | **0** | **47** |
+| **All** | **47** | **1** | **0** | **0** | **46** |
 
 <!-- END catalog:summary -->
 
@@ -75,7 +75,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Bayati, Kim, Saberi (2010), [A Sequential Algorithm for Generating Random Graphs](https://doi.org/10.1007/s00453-009-9340-1)
 - [ ] Del Genio, Kim, Toroczkai, Bassler (2010), [Efficient and Exact Sampling of Simple Graphs with Given Arbitrary Degree Sequence](https://doi.org/10.1371/journal.pone.0010012)
 - [ ] Blitzstein, Diaconis (2011), [A Sequential Importance Sampling Algorithm for Generating Random Graphs with Prescribed Degrees](https://doi.org/10.1080/15427951.2010.557277)
-- [ ] Greenhill (2015), [The switch Markov chain for sampling irregular graphs (Extended Abstract)](https://doi.org/10.1137/1.9781611973730.103)
 - [ ] Viger, Latapy (2016), [Efficient and simple generation of random simple connected graphs with prescribed degree sequence](https://doi.org/10.1093/comnet/cnv013)
 - [ ] Gao, Wormald (2017), [Uniform Generation of Random Regular Graphs](https://doi.org/10.1137/15M1052779)
 - [x] ★ Fosdick, Larremore, Nishimura, Ugander (2018), [Configuring Random Graph Models with Fixed Degree Sequences](https://doi.org/10.1137/16M1087175): [lean4-fosdick2018](https://github.com/formal-network-science/lean4-fosdick2018)
