@@ -658,9 +658,8 @@ url = "https://doi.org/10.1137/16M1087175"
 kind = "theory+method"
 root = "Fosdick2018"
 status = "formalized"
-commit = "e59be5776a7675d1759b336c883606ce25afec58"
+commit = "c736366677b375c50d1b7987b3ce177367710bd0"
 starred = true
-builds_on = ["peixoto2012"]
 
 [[paper]]
 id = "bayati2018"
@@ -1123,7 +1122,7 @@ url = "https://doi.org/10.1103/PhysRevE.78.046110"
 kind = "method"
 root = "Lfr"
 status = "formalized"
-commit = "59a3f3c5fcd36f0e7a4e614c609d20e3a4d89777"
+commit = "5fbbdbb658e29e0ec8ee2803fc8c09c6789ff727"
 starred = true
 builds_on = ["fosdick2018"]
 
@@ -1164,7 +1163,7 @@ url = "https://doi.org/10.1017/nws.2020.45"
 kind = "method"
 root = "Abcd"
 status = "formalized"
-commit = "a5ab9896de240cb510b072be13859190026201ca"
+commit = "4520281f634f6734c38ab548ed8a79affb42a17c"
 starred = true
 
 [[paper]]
