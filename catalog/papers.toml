@@ -1163,7 +1163,8 @@ title = "Artificial Benchmark for Community Detection (ABCD): Fast random graph 
 url = "https://doi.org/10.1017/nws.2020.45"
 kind = "method"
 root = "Abcd"
-status = "todo"
+status = "formalized"
+commit = "a5ab9896de240cb510b072be13859190026201ca"
 starred = true
 
 [[paper]]
