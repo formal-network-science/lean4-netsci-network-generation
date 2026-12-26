@@ -32,11 +32,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Independent edges and scalable generation](#1-independent-edges-and-scalable-generation) | 8 | 0 | 0 | 0 | 8 |
 | [2. Fixed degrees and configuration models](#2-fixed-degrees-and-configuration-models) | 64 | 1 | 0 | 0 | 63 |
 | [3. Degree and block constraints](#3-degree-and-block-constraints) | 12 | 0 | 0 | 0 | 12 |
-| [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 9 | 0 | 0 | 0 | 9 |
+| [4. Planted benchmarks and outliers](#4-planted-benchmarks-and-outliers) | 9 | 1 | 0 | 0 | 8 |
 | [5. Reproducing an observed network](#5-reproducing-an-observed-network) | 4 | 0 | 0 | 0 | 4 |
 | [6. Geometric generators](#6-geometric-generators) | 7 | 0 | 0 | 0 | 7 |
 | [7. Learned generative models](#7-learned-generative-models) | 9 | 0 | 0 | 0 | 9 |
-| **All** | **113** | **1** | **0** | **0** | **112** |
+| **All** | **113** | **2** | **0** | **0** | **111** |
 
 <!-- END catalog:summary -->
 
@@ -149,7 +149,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 4. Planted benchmarks and outliers
 
-- [ ] ★ Lancichinetti, Fortunato, Radicchi (2008), [Benchmark graphs for testing community detection algorithms](https://doi.org/10.1103/PhysRevE.78.046110)
+- [x] ★ Lancichinetti, Fortunato, Radicchi (2008), [Benchmark graphs for testing community detection algorithms](https://doi.org/10.1103/PhysRevE.78.046110): [lean4-lfr](https://github.com/formal-network-science/lean4-lfr)
 - [ ] Lancichinetti, Fortunato (2009), [Benchmarks for testing community detection algorithms on directed and weighted graphs with overlapping communities](https://doi.org/10.1103/PhysRevE.80.016118)
 - [ ] Granell, Darst, Arenas, Fortunato, Gómez (2015), [Benchmark model to assess community structure in evolving networks](https://doi.org/10.1103/PhysRevE.92.012805)
 - [ ] ★ Kamiński, Prałat, Théberge (2021), [Artificial Benchmark for Community Detection (ABCD): Fast random graph model with community structure](https://doi.org/10.1017/nws.2020.45)

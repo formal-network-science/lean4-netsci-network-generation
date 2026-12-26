@@ -1122,8 +1122,10 @@ title = "Benchmark graphs for testing community detection algorithms"
 url = "https://doi.org/10.1103/PhysRevE.78.046110"
 kind = "method"
 root = "Lfr"
-status = "todo"
+status = "formalized"
+commit = "2f405b1a248ec814b599dfb5ea3df10082d98d6c"
 starred = true
+builds_on = ["fosdick2018"]
 
 [[paper]]
 id = "lancichinetti2009-benchmarks"
