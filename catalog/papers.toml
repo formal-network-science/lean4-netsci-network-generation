@@ -1123,7 +1123,7 @@ url = "https://doi.org/10.1103/PhysRevE.78.046110"
 kind = "method"
 root = "Lfr"
 status = "formalized"
-commit = "2f405b1a248ec814b599dfb5ea3df10082d98d6c"
+commit = "59a3f3c5fcd36f0e7a4e614c609d20e3a4d89777"
 starred = true
 builds_on = ["fosdick2018"]
 
